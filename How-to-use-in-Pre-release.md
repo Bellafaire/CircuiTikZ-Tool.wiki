@@ -4,11 +4,11 @@ The layout of the UI in the pre-releases is somewhat bare for the moment and is 
 
 **Tool Selector** - allows user to select from available tools and components to place into the schematic window
 
-**Component String Field **- displays the CircuiTikz parameters used in the latex source output. This is where the user can customize the display of the components placed in the schematic window. Parameters added here will only be reflected in the compiled LaTeX document
+**Component String Field** - displays the CircuiTikz parameters used in the latex source output. This is where the user can customize the display of the components placed in the schematic window. Parameters added here will only be reflected in the compiled LaTeX document
 
 **Component Label Field** - Allows user to label components as they see fit, purely used inside the CircuiTikz tool and is intended to help users keep their components organized in the components window. 
 
-**Components List Box **- Shows all components that are placed on the schematic window. From this box the user can select and delete any components placed down. 
+**Components List Box** - Shows all components that are placed on the schematic window. From this box the user can select and delete any components placed down. 
 
 **Latex display options** - allows user to change display options that can be applied to the entire schematic in the LaTeX output. More will be added soon. 
 
