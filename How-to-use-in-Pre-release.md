@@ -1,0 +1,1 @@
+## Simple Guide to current UI layout
