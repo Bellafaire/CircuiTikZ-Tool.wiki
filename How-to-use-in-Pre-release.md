@@ -16,8 +16,12 @@ The layout of the UI in the pre-releases is somewhat bare for the moment and is 
 
 ## Schematic Window Controls
 Left click - places components (path and non-path) 
+
 center click - pans the window
+
 scroll wheel - zooms in/out
+
+right click - opens property pane (as of pre-release-0.0.6)
 
 ## Placing Components
 Components can be placed by first selecting the component from the tool selector drop-down
@@ -38,6 +42,8 @@ Updating a component's label will also update it's label in the schematic window
 
 ### Deleting Components
 To delete a component select the component in the components list box and press the delete key while the item is selected. this will delete the component from the schematic window. Please note, there is currently no undo functionality at the moment and any components deleted are gone for good. 
+
+**note** as of pre-release-0.0.6 right clicking a component will bring up a property pane which has the option to delete a component without selecting it from the component list on the right.
 
 ### Saving and Opening Schematics
 As of pre-release 0.0.5 schematics can be saved and opened using the "file" menu in the upper left. Using the file chooser will allow the program to save the schematic to a given location or open a flie from any location. 
